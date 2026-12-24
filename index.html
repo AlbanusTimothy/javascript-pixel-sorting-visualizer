@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pixel Sorting Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            PIXEL SORTER
+        </div>
+        <p>Turn ordinary images into algorithmic art.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <span class="eyebrow">ALGORITHM VISUALIZER</span>
+            <h1>Watch pixels <span>come alive.</span></h1>
+            <p>
+                Explore sorting algorithms by watching them rearrange
+                image pixels according to their brightness.
+            </p>
+        </section>
+
+        <section class="controls">
+            <div class="control-group upload-group">
+                <label for="image">Upload an image</label>
+                <input
+                    type="file"
+                    id="image"
+                    accept="image/*"
+                >
+            </div>
+
+            <div class="control-group">
+                <label for="sorting-algorithm">Sorting algorithm</label>
+                <select id="sorting-algorithm">
+                    <option value="quick">Quick Sort</option>
+                    <option value="merge">Merge Sort</option>
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                </select>
+            </div>
+
+            <div class="buttons">
+                <button id="start-button" class="btn btn-primary">
+                    <span>▶</span> Start
+                </button>
+
+                <button id="pause-button" class="btn btn-secondary">
+                    <span>Ⅱ</span> Pause
+                </button>
+
+                <button id="reset-button" class="btn btn-secondary">
+                    <span>↻</span> Reset
+                </button>
+            </div>
+        </section>
+
+        <section class="status-panel">
+            <div class="status-indicator">
+                <span id="status-dot" class="status-dot"></span>
+                <span id="status">Loading sample image...</span>
+            </div>
+
+            <span class="status-description">
+                Pixels are compared by brightness
+            </span>
+        </section>
+
+        <section class="canvas-section">
+            <div class="canvas-card">
+                <div class="canvas-heading">
+                    <div>
+                        <span class="canvas-number">01</span>
+                        <h2>Original image</h2>
+                    </div>
+                    <span class="canvas-label">SOURCE</span>
+                </div>
+
+                <div class="canvas-wrapper">
+                    <canvas id="original-canvas"></canvas>
+                </div>
+            </div>
+
+            <div class="canvas-card">
+                <div class="canvas-heading">
+                    <div>
+                        <span class="canvas-number">02</span>
+                        <h2>Sorted image</h2>
+                    </div>
+                    <span class="canvas-label">LIVE OUTPUT</span>
+                </div>
+
+                <div class="canvas-wrapper">
+                    <canvas id="sorting"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-card">
+                <span class="info-icon">⌘</span>
+                <h3>Five algorithms</h3>
+                <p>Compare five different sorting approaches.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">◈</span>
+                <h3>Pixel manipulation</h3>
+                <p>Watch individual pixels move into a new order.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">⏱</span>
+                <h3>Live animation</h3>
+                <p>Pause, resume, and restart the sorting process.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>PIXEL SORTER <span>•</span> Algorithm Visualization Project</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
